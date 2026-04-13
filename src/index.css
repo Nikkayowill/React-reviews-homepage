@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap");
+@import "tailwindcss";
+
+:root {
+	--page-bg: #f6f2ea;
+	--page-bg-strong: #efe6d8;
+	--ink: #1f2937;
+	--muted-ink: #8b7358;
+	--tomato-red: #dc2626;
+	--soft-red: #fecaca;
+	--fresh-green: #16a34a;
+	--brand-gold: #d97706;
+}
+
+html {
+	background:
+		radial-gradient(circle at top left, rgba(254, 242, 242, 0.92), transparent 28%),
+		radial-gradient(circle at bottom right, rgba(254, 243, 199, 0.68), transparent 24%),
+		linear-gradient(180deg, var(--page-bg) 0%, #fffdf8 100%);
+}
+
+body {
+	min-width: 320px;
+	min-height: 100vh;
+	color: var(--ink);
+	font-family: "Archivo", sans-serif;
+	background: transparent;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+	text-wrap: balance;
+}
+
+p {
+	text-wrap: pretty;
+}
+
+button {
+	cursor: pointer;
+}
+
+::selection {
+	background: rgba(220, 38, 38, 0.16);
+}
+
